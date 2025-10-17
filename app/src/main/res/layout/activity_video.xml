@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C5FF88"
+    android:backgroundTint="#C5FF88"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <VideoView
+        android:id="@+id/VideoView"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="61dp" />
+
+    <LinearLayout
+        android:id="@+id/controls_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/VideoView"
+        android:layout_marginTop="24dp"
+        android:gravity="center_horizontal"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnPlayVideo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#6F9451"
+            android:backgroundTint="#6F9451"
+            android:fontFamily="@font/anton"
+            android:text="Play"
+            app:rippleColor="#6F9451" />
+
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btnPauseVideo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#6F9451"
+            android:backgroundTint="#6F9451"
+            android:fontFamily="@font/anton"
+            android:text="Pause" />
+
+    </LinearLayout>
+
+</RelativeLayout>
